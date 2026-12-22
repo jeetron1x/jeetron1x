@@ -6,7 +6,7 @@
 
   "now": { "role": "First Year CS Student", "where": "@ ITER, Bhubaneswar" },
   "creating": "Platforms that make our life efficient and safe",
-  "stack": ["Java", "HTML", "CSS", "JavaScript", "Node.js", "C#", "Python", "Git"],
+  "stack": ["TypeScript", "Rust", "Java", "HTML", "CSS", "JavaScript", "Node.js", "C#", "Python", "Git"],
   "highlights": [
     "Building tools that make everyday life efficient & safe",
     "First-year CS student diving into full-stack development",
