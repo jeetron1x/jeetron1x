@@ -3,7 +3,7 @@
   <img src="https://www.gitskins.com/api/section/metro-map?username=jeetron1x&mode=dark&v=2026-11-11" width="100%" alt="Jeet Kumar Sarkar's repositories as a metro map, one line per language" />
 </picture></a>
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
+<sub>VENI VIDI VICI.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=jeetron1x&mode=light&v=2026-11-11" />
